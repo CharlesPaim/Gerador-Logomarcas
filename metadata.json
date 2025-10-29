@@ -1,0 +1,5 @@
+{
+  "name": "Estúdio de Imagens Gemini",
+  "description": "Um aplicativo que permite aos usuários gerar logos exclusivos a partir de um tema usando Gemini AI. Os recursos incluem compartilhamento, download e cópia das imagens geradas.",
+  "requestFramePermissions": []
+}
